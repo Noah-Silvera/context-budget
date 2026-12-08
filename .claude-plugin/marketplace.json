@@ -1,0 +1,13 @@
+{
+  "name": "context-budget",
+  "owner": {
+    "name": "Noah Silvera"
+  },
+  "plugins": [
+    {
+      "name": "context-budget",
+      "source": "./",
+      "description": "Ratcheting byte caps for CLAUDE.md files: a file may not grow past its recorded cap, a shrunk file tightens the cap, and raising a cap needs a reviewable reason."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "context-budget",
+  "version": "0.1.0",
+  "description": "Ratcheting byte caps for CLAUDE.md files: a file may not grow past its recorded cap, a shrunk file tightens the cap, and raising a cap needs a reviewable reason.",
+  "author": {
+    "name": "Noah Silvera"
+  },
+  "license": "MIT"
+}
